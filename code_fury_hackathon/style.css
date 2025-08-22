@@ -1,0 +1,157 @@
+/* General Styling */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #24243b;
+  color: #331E36;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #41337A;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #697e64;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  margin: 0 15px;
+  position: relative;
+}
+
+.nav-links a {
+  color: #b1d1ce;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #cad6dc;
+}
+
+/* Dropdown */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #331E36;
+  min-width: 120px;
+  z-index: 1;
+}
+
+.dropdown-content li {
+  padding: 10px;
+}
+
+.dropdown-content a {
+  color: #bbd8d6;
+  display: block;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* SOS Button */
+.sos-btn {
+  background-color: #E63946;
+  padding: 8px 15px;
+  border-radius: 5px;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+  background: url('img4.jpg') no-repeat center center/cover;
+  height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #afc9c0;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 40px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin: 20px 0;
+}
+
+.cta-btn {
+  background-color: #6EA4BF;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  color: #331E36;
+  font-weight: bold;
+}
+
+/* User Boxes */
+.user-boxes {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 30px;
+}
+
+.box {
+  background-color: #c2ddef;
+  border: 2px solid #41337A;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 15px;
+  width: 180px;
+  text-align: center;
+  font-weight: 600;
+  text-decoration: none;
+  color: #331E36;
+  transition: transform 0.3s, background-color 0.3s;
+}
+
+.box:hover {
+  background-color: #6EA4BF;
+  transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+  background-color: #331E36;
+  color: #0f97d1;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+}
+
+/* Dark Mode */
+.dark-mode {
+  background-color: #331E36;
+  color: #ECFEE8;
+}
+
+.dark-mode .navbar {
+  background-color: #074c6f;
+}
+
+.dark-mode .box {
+  background-color: #41337A;
+  color: #ECFEE8;
+}

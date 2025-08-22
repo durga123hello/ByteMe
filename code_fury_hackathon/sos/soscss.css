@@ -1,0 +1,106 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.chat-box {
+  background: #fff;
+  width: 350px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  padding: 20px;
+  text-align: center;
+}
+
+.chat-header {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #444;
+}
+
+.sos-btn {
+  background-color: #e63946;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 25px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.sos-btn:hover {
+  background-color: #b71c1c;
+}
+
+/* Modal styles */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  width: 300px;
+  text-align: center;
+  animation: slideDown 0.3s ease;
+}
+
+.modal-content h3 {
+  margin: 0 0 15px;
+  color: #333;
+}
+
+.option-btn {
+  display: block;
+  background: #0077b6;
+  color: white;
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.option-btn:hover {
+  background: #023e8a;
+}
+
+.close-btn {
+  margin-top: 10px;
+  background: #999;
+}
+
+@keyframes slideDown {
+  from { transform: translateY(-50px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* Guidelines box */
+#guidelinesBox {
+  margin-top: 15px;
+  text-align: left;
+  background: #f1f1f1;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 14px;
+  color: #333;
+  border-left: 4px solid #0077b6; /* little highlight */
+  display: none; /* hidden until triggered */
+}

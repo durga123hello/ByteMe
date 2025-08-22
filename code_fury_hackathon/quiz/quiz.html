@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Scam Awareness Quiz</title>
+  <link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+  <header>
+    <h1>CyberSpark</h1>
+    <p>Your one-stop guide to staying safe online 🚀</p>
+  </header>
+  <div class="quiz-container">
+    <h2>Scam Awareness Quiz</h2>
+    <div id="category-screen">
+      <p>Select a category:</p>
+      <button class="btn" onclick="startQuiz('students')">Students</button>
+      <button class="btn" onclick="startQuiz('professionals')">Professionals</button>
+      <button class="btn" onclick="startCategory('homemakers')">Homemakers</button>
+      <button class="btn" onclick="startCategory('rural')">Rural Users</button>
+      <button class="btn" onclick="startQuiz('seniors')">Seniors</button>
+    </div>
+    <div id="quiz-screen" style="display:none;">
+      <h3 id="question-text"></h3>
+      <div id="answer-buttons"></div>
+      <button id="next-btn" onclick="nextQuestion()">Next</button>
+      <div id="result"></div>
+    </div>
+  </div>
+  <footer>
+    <p>© 2025 CyberSpark</p>
+  </footer>
+  <script src="quiz.js"></script>
+</body>
+</html>

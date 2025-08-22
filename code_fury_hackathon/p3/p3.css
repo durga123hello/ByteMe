@@ -1,0 +1,100 @@
+/* General reset */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  background:url("img3.jpg");
+  color: #333;
+}
+
+header, footer {
+  background: #2e0a5b;
+  color: #fff;
+  text-align: center;
+  padding: 1.5rem;
+}
+
+header h1 {
+  margin: 0;
+}
+
+main {
+  padding: 2rem;
+  max-width: 900px;
+  margin: auto;
+}
+
+section {
+  background: #f5e2fd;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  opacity: 80%;
+}
+
+/* Role Guides */
+.role-tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+.role-tab {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #e1bee7;
+}
+.role-tab:hover {
+  background: #ce93d8;
+}
+
+/* Checklist */
+#checklist ul {
+  list-style: none;
+  padding: 0;
+}
+#checklist li {
+  padding: 0.5rem 0;
+}
+
+/* Breach Check */
+#breach-check input {
+  padding: 0.5rem;
+  margin-right: 0.5rem;
+  width: 60%;
+  max-width: 300px;
+}
+#breach-check button {
+  padding: 0.5rem 1rem;
+  background: #7b1fa2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+#breach-check button:hover {
+  background: #6a1b9a;
+}
+#breach-result {
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+/* Useful Links */
+#useful-links ul {
+  list-style: none;
+  padding: 0;
+}
+#useful-links li {
+  margin: 0.5rem 0;
+}
+#useful-links a {
+  color: #6a1b9a;
+  text-decoration: none;
+}
+#useful-links a:hover {
+  text-decoration: underline;
+}

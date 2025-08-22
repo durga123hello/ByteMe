@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOS Popup</title>
+  <link rel="stylesheet" href="soscss.css"> <!-- CSS link -->
+</head>
+<body>
+
+  <!-- SOS Card -->
+  <div class="chat-box">
+    <div class="chat-header">Quick SOS</div>
+    <button class="sos-btn" onclick="openModal()">🚨 SOS</button>
+  </div>
+
+  <!-- Modal -->
+  <div id="sosModal" class="modal">
+    <div class="modal-content">
+      <h3>Emergency Actions</h3>
+
+      <button class="option-btn" onclick="showGuidelines('block')">🚫 Block Number</button>
+      <button class="option-btn" onclick="showGuidelines('report')">⚠️ Report Fraud</button>
+      <button class="option-btn" onclick="showGuidelines('helpline')">☎️ About 1930 Helpline</button>
+      <button class="option-btn close-btn" onclick="closeModal()">❌ Close</button>
+
+      <!-- Guidelines section -->
+      <div id="guidelinesBox">
+        <strong>Guidelines:</strong>
+        <p id="guidelinesText"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="sos_java.js"></script> <!-- JS link -->
+</body>
+</html>
+

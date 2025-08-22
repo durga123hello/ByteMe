@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cyber Safety Portal</title>
+  <link rel="stylesheet" href="cs.css">
+</head>
+<body>
+  <header>
+    <h1>CyberSpark</h1>
+    <p>Your one-stop guide to staying safe online 🚀</p>
+  </header>
+
+  <div class="case-container">
+
+    <div id="category-screen">
+      <p>Select your category:</p>
+      <button class="btn" onclick="Category('students')">Students</button>
+      <button class="btn" onclick="Category('professionals')">Professionals</button>
+      <button class="btn" onclick="Category('homemakers')">Homemakers</button>
+      <button class="btn" onclick="Category('rural')">Rural Users</button>
+      <button class="btn" onclick="Category('seniors')">Senior Citizens</button>
+    </div>
+    <div id="scenario-screen" style="display:none;">
+      <h2 id="scenario-text"></h2>
+      <div id="option-buttons"></div>
+      <button id="next-btn" onclick="nextScenario()">Next</button>
+      <button id="back-btn" onclick="goBack()">Go Back</button>
+      <p id="feedback"></p>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 CyberSpark</p>
+  </footer>
+
+  <script src="cs.js"></script>
+</body>
+</html>
