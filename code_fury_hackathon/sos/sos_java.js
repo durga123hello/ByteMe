@@ -1,8 +1,3 @@
-// Open modal
-function openModal() {
-  document.getElementById("sosModal").style.display = "flex";
-}
-
 // Close modal
 function closeModal() {
   document.getElementById("sosModal").style.display = "none";
@@ -18,10 +13,10 @@ function showGuidelines(action) {
     text.innerHTML = "📵 To block a suspicious number:<br>1. Open your phone’s call settings.<br>2. Go to Block/Spam.<br>3. Add the number.<br><b>This prevents further calls.</b>";
   } 
   else if (action === "report") {
-    text.innerHTML = "⚠️ To report fraud:<br>1. Note down details (number, message, amount).<br>2. File a report via <a href='https://cybercrime.gov.in' target='_blank'>cybercrime.gov.in</a> or your local police.<br><b>Act quickly to avoid losses!</b>";
+    text.innerHTML = "⚠ To report fraud:<br>1. Note down details (number, message, amount).<br>2. File a report via <a href='https://cybercrime.gov.in' target='_blank'>cybercrime.gov.in</a> or your local police.<br><b>Act quickly to avoid losses!</b>";
   }
   else if (action === "helpline") {
-    text.innerHTML = "☎️ <b>About Helpline 1930:</b><br>1930 is India’s official National Cyber Crime Helpline.<br><br>" +
+    text.innerHTML = "☎ <b>About Helpline 1930:</b><br>1930 is India’s official National Cyber Crime Helpline.<br><br>" +
                      "👉 Call 1930 immediately if you have been a victim of online financial fraud.<br>" +
                      "👉 Provide transaction details, account number, phone number used, and time of fraud.<br>" +
                      "👉 They will help block the fraudulent transaction and guide you on next steps.<br><br>" +
@@ -30,4 +25,3 @@ function showGuidelines(action) {
 
   box.style.display = "block";
 }
-

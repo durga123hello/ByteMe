@@ -50,15 +50,21 @@ section {
 .role-tab:hover {
   background: #ce93d8;
 }
-
-/* Checklist */
+#safety-checklist{
+  padding: 1.5rem;
+  background-color: #f3e5f6;
+  color: #333;
+  border-radius: 9px;
+  opacity: 87%;
+}
+/* Checklist 
 #checklist ul {
   list-style: none;
   padding: 0;
 }
 #checklist li {
   padding: 0.5rem 0;
-}
+}*/
 
 /* Breach Check */
 #breach-check input {
@@ -83,7 +89,7 @@ section {
   font-weight: bold;
 }
 
-/* Useful Links */
+
 #useful-links ul {
   list-style: none;
   padding: 0;
