@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Verify your email!</title>
+  <link rel="stylesheet" href="vue.css"/>
+</head>
+<body>
+    <div class="container">
+  <h2>🔍 Check if your email is in a data breach</h2>
+  <form id="hibpForm">
+    <input type="email" id="hibpEmail" placeholder="Enter your email" required />
+    <button type="submit">Check</button>
+  </form>
+  <div id="hibpResult" style="margin-top: 1em; font-family: sans-serif;"></div>
+
+  <script>
+    const API_KEY = "YOUR_HIBP_API_KEY"; // Replace with your key
+
+    document.getElementById("hibpForm").addEventListener("submit", async function(e) {
+      e.preventDefault();
+      const email = document.getElementById("hibpEmail").value.trim();
+      const result = document.getElementById("hibpResult");
+      result.innerHTML = "⏳ Checking breaches...";
+
+      try {
+        const response = await fetch(`https://haveibeenpwned.com/api/v3/breachedaccount/${encodeURIComponent(email)}`, {
+          method: "GET",
+          headers: {
+            "hibp-api-key": API_KEY,
+            "user-agent": "YourAppName"   // required by HIBP
+          }
+        });
+
+        if (response.status === 404) {
+          result.innerHTML = "✅ No breaches found for this email.";
+        } else if (response.ok) {
+          const data = await response.json();
+          const names = data.map(b => b.Name).join(", ");
+          result.innerHTML = `⚠️ Found in breaches: <b>${names}</b>. Change your passwords & enable 2FA.`;
+        } else {
+          result.innerHTML = `⚠️ Error: ${response.status} - ${response.statusText}`;
+        }
+      } catch (err) {
+        result.innerHTML = "❌ Failed to check. Please try again.";
+        console.error(err);
+      }
+    });
+  </script>
+    </div>
+</body>
+</html>

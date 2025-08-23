@@ -17,9 +17,10 @@ body {
 }
 
 .logo {
-  color: #697e64;
+  color: #f4f6f4;
   font-size: 22px;
   font-weight: 600;
+  font-style: bold;
 }
 
 .nav-links {
@@ -97,11 +98,11 @@ body {
 }
 
 .cta-btn {
-  background-color: #6EA4BF;
+  background-color: #fb3f06;
   padding: 10px 20px;
   border-radius: 5px;
   text-decoration: none;
-  color: #331E36;
+  color: #f8f6f8;
   font-weight: bold;
 }
 
@@ -114,8 +115,8 @@ body {
 }
 
 .box {
-  background-color: #c2ddef;
-  border: 2px solid #41337A;
+  background-color: #ed5421;
+  border: 2px ;
   border-radius: 10px;
   padding: 20px;
   margin: 15px;
@@ -123,19 +124,19 @@ body {
   text-align: center;
   font-weight: 600;
   text-decoration: none;
-  color: #331E36;
+  color: #f7f5f8;
   transition: transform 0.3s, background-color 0.3s;
 }
 
 .box:hover {
-  background-color: #6EA4BF;
+  background-color: rgb(220, 134, 14);
   transform: scale(1.05);
 }
 
 /* Footer */
 footer {
   background-color: #331E36;
-  color: #0f97d1;
+  color: #fbfbfb;
   text-align: center;
   padding: 20px;
   margin-top: 30px;
