@@ -1,4 +1,4 @@
-/* General reset */
+
 body {
   font-family: Arial, sans-serif;
   margin: 0;
@@ -34,7 +34,7 @@ section {
   opacity: 80%;
 }
 
-/* Role Guides */
+
 .role-tabs {
   display: flex;
   gap: 0.5rem;
@@ -57,16 +57,7 @@ section {
   border-radius: 9px;
   opacity: 87%;
 }
-/* Checklist 
-#checklist ul {
-  list-style: none;
-  padding: 0;
-}
-#checklist li {
-  padding: 0.5rem 0;
-}*/
 
-/* Breach Check */
 #breach-check input {
   padding: 0.5rem;
   margin-right: 0.5rem;

@@ -22,6 +22,5 @@ async function fetchCyberNews() {
   }
 }
 
-// Fetch news on page load
 fetchCyberNews();
 

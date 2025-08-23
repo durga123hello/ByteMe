@@ -1,4 +1,4 @@
-/************ Role-based guides (content) ************/
+
 const ROLE_GUIDES = {
   students: {
     title: "Students",
@@ -52,7 +52,7 @@ const ROLE_GUIDES = {
   }
 };
 
-/************ Render role guides ************/
+
 function renderRoleGuides(mountId = "role-guides") {
   const root = document.getElementById(mountId);
   if (!root) return;
@@ -71,14 +71,13 @@ function renderRoleGuides(mountId = "role-guides") {
       <ul>${g.tips.map(t => `<li>${t}</li>`).join("")}</ul>
     `;
   };
-  // default
+
   setRole("students");
   root.querySelectorAll(".role-tab").forEach(btn => {
     btn.addEventListener("click", () => setRole(btn.dataset.role));
   });
 }
 
-/************ Digital Safety Checklist ************/
 const CHECKLIST_ITEMS = [
   "Enable 2-Factor Authentication (2FA) on email & UPI apps",
   "Never share OTP, PIN, CVV, or card images",
@@ -125,7 +124,6 @@ function renderChecklist(mountId = "safety-checklist") {
   };
 }
 
-/************ Website safety tools ************/
 function bindSiteCheckers() {
   const urlInput = document.getElementById("urlToCheck");
   const sbBtn = document.getElementById("checkSafeBrowsing");
@@ -151,7 +149,6 @@ function bindSiteCheckers() {
   };
 }
 
-/************ HIBP (demo simulation) ************/
 const DEMO_BREACH_DB = {
   "demo@demo.com": ["LinkedIn", "Canva", "Zomato"],
   "test@example.com": ["Adobe"]
@@ -175,10 +172,9 @@ function setupHibpDemo() {
   });
 }
 
-/************ Boot ************/
 document.addEventListener("DOMContentLoaded", () => {
   renderRoleGuides();
   renderChecklist();
   bindSiteCheckers();
-  setupHibpDemo(); // using demo mode
+  setupHibpDemo(); 
 });

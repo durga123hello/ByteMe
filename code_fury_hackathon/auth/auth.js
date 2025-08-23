@@ -43,11 +43,9 @@ function showPage(page) {
   msg.textContent = "";
 }
 
-// Dark mode
 document.getElementById("darkModeToggle").onclick = () =>
   document.body.classList.toggle("dark");
 
-// Login
 document.getElementById("loginForm").addEventListener("submit", e => {
   e.preventDefault();
   const email = loginEmail.value, pass = loginPassword.value;
@@ -56,7 +54,6 @@ document.getElementById("loginForm").addEventListener("submit", e => {
     .catch(err => msg.textContent = "❌ " + err.message);
 });
 
-// Signup
 document.getElementById("signupForm").addEventListener("submit", e => {
   e.preventDefault();
   const email = signupEmail.value, pass = signupPassword.value;
@@ -65,7 +62,6 @@ document.getElementById("signupForm").addEventListener("submit", e => {
     .catch(err => msg.textContent = "❌ " + err.message);
 });
 
-// Reset
 document.getElementById("resetForm").addEventListener("submit", e => {
   e.preventDefault();
   const email = resetEmail.value;
@@ -74,21 +70,17 @@ document.getElementById("resetForm").addEventListener("submit", e => {
     .catch(err => msg.textContent = "❌ " + err.message);
 });
 
-// Google login
 document.getElementById("googleBtn").onclick = () => {
   const provider = new GoogleAuthProvider();
   signInWithPopup(auth, provider).catch(err => msg.textContent = err.message);
 };
 
-// Anonymous login
 document.getElementById("anonBtn").onclick = () => {
   signInAnonymously(auth).catch(err => msg.textContent = err.message);
 };
 
-// Logout
 document.getElementById("logoutBtn").onclick = () => signOut(auth);
 
-// Auth state observer
 onAuthStateChanged(auth, user => {
   if (user) {
     authDiv.hidden = true;

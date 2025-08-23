@@ -4,21 +4,21 @@ body {
   font-family: Arial, sans-serif;
   background: url("../img4.jpg") no-repeat center center/cover;
   display: flex;
-  flex-direction: column; /* stack content vertically */
-  min-height: 100vh;      /* full viewport height */
+  flex-direction: column; 
+  min-height: 100vh;      
   margin: 0;
   padding: 20px;
-  justify-content: center; /* vertical centering */
-  align-items: center;     /* horizontal centering */
+  justify-content: center; 
+  align-items: center;     
 }
 
 .container {
   width: 500px;
-  background: rgba(255, 255, 255, 0.9); /* semi-transparent */
+  background: rgba(255, 255, 255, 0.9); 
   border-radius: 10px;
   padding: 20px;
   box-shadow: 0 5px 15px rgba(0,0,0,0.2);
-  /* remove flex:1 to prevent stretching */
+  
 }
 
 
@@ -49,34 +49,32 @@ a:hover {
   text-decoration: underline;
 }
 footer {
-  width: 100%; /* span full width of viewport */
+  width: 100%; 
   background-color: #331E36;
   color: #fbfbfb;
   text-align: center;
   padding: 20px;
-  margin-top: auto; /* pushes footer to bottom */
-  box-sizing: border-box; /* ensures padding doesn’t exceed width */
-  position: relative; /* keeps it in normal flow */
+  margin-top: auto; 
+  box-sizing: border-box; 
+  position: relative; 
 }
 header {
-  width: 100%;                /* full width */
-  background-color: #331E36;  /* blue */
+  width: 100%;                
+  background-color: #331E36;  
   padding: 25px;
   text-align: center;
   border-radius: 10px;
-  color: #fff;               /* white text */
+  color: #fff;               
   box-shadow: 0 4px 10px rgba(249, 248, 248, 0.2);
-  margin-bottom: 20px;       /* space below */
+  margin-bottom: 20px;       
 }
 
-/* Style the main title */
 header h1 {
   font-size: 28px;
   font-weight: bold;
   margin: 0;
 }
 
-/* Style the subtitle */
 header p {
   font-size: 16px;
   margin: 5px 0 0 0;

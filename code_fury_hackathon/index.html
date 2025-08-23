@@ -5,17 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CyberSpark</title>
   <link rel="stylesheet" href="style.css">
-  <!-- Google Fonts -->
+
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
 </head>
 <body>
-  <!-- Navbar -->
+ 
   <nav class="navbar">
     <div class="logo">CyberSpark</div>
     <ul class="nav-links">
       <li><a href="auth/auth.html" id="home-link">LogIn/Register</a></li>
 
-      <!-- Language Dropdown -->
+      
       <li class="dropdown">
         <a href="#">Language ▾</a>
         <ul class="dropdown-content">
@@ -24,7 +24,7 @@
         </ul>
       </li>
 
-      <!-- Mode Dropdown -->
+     
       <li class="dropdown">
         <a href="#">Mode ▾</a>
         <ul class="dropdown-content">
@@ -33,14 +33,14 @@
         </ul>
       </li>
 
-      <!-- SOS Button -->
+   
       <li>
         <a href="sos/sosht_ml.html" class="sos-btn">SOS</a>
       </li>
     </ul>
   </nav>
 
-  <!-- Hero Section -->
+ 
   <section class="hero">
     <div class="hero-text">
       <h1 id="hero-title">Stay Safe from Cyber Fraud</h1>
@@ -69,7 +69,7 @@
   </footer>
 
   <script>
-    // Light/Dark Mode Toggle
+   
     function setMode(mode) {
       if (mode === "dark") {
         document.body.classList.add("dark-mode");
@@ -78,7 +78,7 @@
       }
     }
 
-    // Language Translations
+    
     const translations = {
       en: {
         home: "Home",
@@ -106,7 +106,6 @@
       }
     };
 
-    // Function to set language
     function setLanguage(lang) {
       document.getElementById("home-link").textContent = translations[lang].home;
       document.getElementById("hero-title").textContent = translations[lang].heroTitle;

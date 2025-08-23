@@ -1,6 +1,6 @@
 body {
   font-family: Arial, sans-serif;
-  /*background-color: #f2f2f2;*/
+  
   background: url("../img4.jpg");
   display: flex;
   justify-content: center;
@@ -40,7 +40,7 @@ body {
   background-color: #b71c1c;
 }
 
-/* Modal styles */
+
 .modal {
   display: none;
   position: fixed;
@@ -94,7 +94,6 @@ body {
   to { transform: translateY(0); opacity: 1; }
 }
 
-/* Guidelines box */
 #guidelinesBox {
   margin-top: 15px;
   text-align: left;
@@ -103,9 +102,7 @@ body {
   border-radius: 10px;
   font-size: 14px;
   color: #333;
-  border-left: 4px solid #0077b6; /* little highlight */
-  display: none; /* hidden until triggered */
+  border-left: 4px solid #0077b6; 
+  display: none; 
 }
-/* soscss.css */
 
-/* Button style for Home Page */
