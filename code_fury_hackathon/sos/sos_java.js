@@ -11,6 +11,7 @@ function closeModal() {
   homeBtn.addEventListener("click", function() {
     window.location.href = "index.html"; 
   });
+}
 
 function showGuidelines(action) {
   const box = document.getElementById("guidelinesBox");

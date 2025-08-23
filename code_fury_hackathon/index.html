@@ -45,11 +45,10 @@
     <div class="hero-text">
       <h1 id="hero-title">Stay Safe from Cyber Fraud</h1>
       <p id="hero-desc">
-        CyberSpark helps you learn how to protect yourself from phishing, UPI scams, 
-        and identity theft.
+        Igniting cyber awareness for every generation.
       </p>
-      <a href="auth/auth.html" class="cta-btn" id="cta-btn">Get Started</a>
-      <a href="vid/vid.html" class="cta-btn" id="cta-btn">Know more</a>
+      <a href="auth/auth.html" class="cta-btn" id="cta-btn-start">Get Started</a>
+      <a href="vid/vid.html" class="cta-btn" id="cta-btn-know">Know more</a>
     </div>
   </section>
 
@@ -83,8 +82,9 @@
       en: {
         home: "Home",
         heroTitle: "Stay Safe from Cyber Fraud",
-        heroDesc: "CyberSpark helps you learn how to protect yourself from phishing, UPI scams, and identity theft.",
-      
+        heroDesc: "Igniting cyber awareness for every generation.",
+        ctaStart: "Get Started",
+        ctaKnow: "Know more",
         box1: "Guidelines",
         box2: "Scam awarness quiz",
         box3: "Verify your email",
@@ -94,9 +94,10 @@
       },
       kn: {
         home: "ಮುಖಪುಟ",
-        heroTitle: "ಸೈಬರ್ ಮೋಸಗಳಿಂದ ಸುರಕ್ಷಿತವಾಗಿರಿ",
-        heroDesc: "ಸೈಬರ್‌ಸ್ಪಾರ್ಕ್ ನಿಮಗೆ ಫಿಷಿಂಗ್, ಯುಪಿಐ ಮೋಸಗಳು ಮತ್ತು ಗುರುತಿನ ಕಳವುಗಳಿಂದ ನಿಮ್ಮನ್ನು ರಕ್ಷಿಸಿಕೊಳ್ಳುವುದು ಹೇಗೆ ಎಂಬುದನ್ನು ಕಲಿಸುತ್ತದೆ. ಪ್ರಾರಂಭಿಸಲು ಕೆಳಗಿನ ನಿಮ್ಮ ಪ್ರೊಫೈಲ್ ಆಯ್ಕೆಮಾಡಿ.",
-        
+        heroTitle: "ಸೈಬರ್ ವಂಚನೆಯಿಂದ ಸುರಕ್ಷಿತವಾಗಿರಿ",
+        heroDesc: "ಪ್ರತಿ ಪೀಳಿಗೆಗೂ ಸೈಬರ್ ಜಾಗೃತಿ ಮೂಡಿಸುವುದು.",
+        ctaStart: "ಆರಂಭಿಸಿ",
+        ctaKnow: "ಹೆಚ್ಚು ತಿಳಿಯಿರಿ",
         box1: "ಮಾರ್ಗಸೂಚಿ",
         box2: "ವಂಚನೆ ಜಾಗೃತಿ",
         box3: "ಪರಿಶೀಲನೆ",
@@ -110,7 +111,8 @@
       document.getElementById("home-link").textContent = translations[lang].home;
       document.getElementById("hero-title").textContent = translations[lang].heroTitle;
       document.getElementById("hero-desc").textContent = translations[lang].heroDesc;
-      document.getElementById("cta-btn").textContent = translations[lang].cta;
+      document.getElementById("cta-btn-start").textContent = translations[lang].ctaStart;
+      document.getElementById("cta-btn-know").textContent = translations[lang].ctaKnow;
       document.getElementById("box1").textContent = translations[lang].box1;
       document.getElementById("box2").textContent = translations[lang].box2;
       document.getElementById("box3").textContent = translations[lang].box3;

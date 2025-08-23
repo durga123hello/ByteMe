@@ -1,4 +1,3 @@
-const API_KEY = "17005818c1ea48ca9c57cedd88d1a27d";
 const newsList = document.getElementById("newsList");
 
 async function fetchCyberNews() {
