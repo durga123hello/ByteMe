@@ -76,4 +76,15 @@ body.dark button {
 body.dark button:hover {
   background: #c62828;
 }
-
+header,footer {
+    background-color: #41337A;
+    padding: 5px 20px;
+    display: flex;
+    justify-content: flex-start;
+    align-items:center;
+    flex-direction:column-reverse;
+}
+footer {
+  width: 100%;
+  margin-top: 120px;
+}

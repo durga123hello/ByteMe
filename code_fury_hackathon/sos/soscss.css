@@ -86,6 +86,7 @@ body {
 .close-btn {
   margin-top: 10px;
   background: #999;
+  text-decoration: none;
 }
 
 @keyframes slideDown {
@@ -105,3 +106,6 @@ body {
   border-left: 4px solid #0077b6; /* little highlight */
   display: none; /* hidden until triggered */
 }
+/* soscss.css */
+
+/* Button style for Home Page */

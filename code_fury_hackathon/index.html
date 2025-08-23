@@ -13,7 +13,7 @@
   <nav class="navbar">
     <div class="logo">CyberSpark</div>
     <ul class="nav-links">
-      <li><a href="#" id="home-link">Home</a></li>
+      <li><a href="auth/auth.html" id="home-link">LogIn/Register</a></li>
 
       <!-- Language Dropdown -->
       <li class="dropdown">
@@ -46,9 +46,10 @@
       <h1 id="hero-title">Stay Safe from Cyber Fraud</h1>
       <p id="hero-desc">
         CyberSpark helps you learn how to protect yourself from phishing, UPI scams, 
-        and identity theft. Choose your profile below to get started.
+        and identity theft.
       </p>
       <a href="auth/auth.html" class="cta-btn" id="cta-btn">Get Started</a>
+      <a href="vid/vid.html" class="cta-btn" id="cta-btn">Know more</a>
     </div>
   </section>
 
@@ -56,9 +57,10 @@
   <section class="user-boxes">
     <a href="p3/p3.html" class="box" id="box1">Guidelines</a>
     <a href="quiz/quiz.html" class="box" id="box2">Scam awarness quiz</a>
-    <a href="auth/auth.html" class="box" id="box3">Verify your email</a>
+    <a href="auth/vue/vue.html" class="box" id="box3">Verify your email</a>
     <a href="case_study/cs.html" class="box" id="box4">Case study</a>
     <a href="workshops/workhtml.html" class="box" id="box5">Workshops</a>
+    <a href="news/news.html" class="box" id="box6">Cyber News Hub</a>
   </section>
 
   <footer>
@@ -81,13 +83,14 @@
       en: {
         home: "Home",
         heroTitle: "Stay Safe from Cyber Fraud",
-        heroDesc: "CyberSpark helps you learn how to protect yourself from phishing, UPI scams, and identity theft. Choose your profile below to get started.",
+        heroDesc: "CyberSpark helps you learn how to protect yourself from phishing, UPI scams, and identity theft.",
       
         box1: "Guidelines",
         box2: "Scam awarness quiz",
         box3: "Verify your email",
         box4: "Case study",
-        box5: "Workshops"
+        box5: "Workshops",
+        box6: "Cybersecurity News"
       },
       kn: {
         home: "ಮುಖಪುಟ",
@@ -98,7 +101,8 @@
         box2: "ವಂಚನೆ ಜಾಗೃತಿ",
         box3: "ಪರಿಶೀಲನೆ",
         box4: "ಪ್ರಕರಣಾಧ್ಯಯನ",
-        box5: "ಕಾರ್ಯಾಗಾರಗಳು"
+        box5: "ಕಾರ್ಯಾಗಾರಗಳು",
+        box6: "ಸೈಬರ್ ಭದ್ರತೆ ಸುದ್ದಿ"
       }
     };
 
@@ -113,6 +117,7 @@
       document.getElementById("box3").textContent = translations[lang].box3;
       document.getElementById("box4").textContent = translations[lang].box4;
       document.getElementById("box5").textContent = translations[lang].box5;
+      document.getElementById("box6").textContent = translations[lang].box6;
     }
   </script>
 </body>

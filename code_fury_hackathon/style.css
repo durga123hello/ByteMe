@@ -2,7 +2,7 @@
 body {
   margin: 0;
   font-family: 'Poppins', sans-serif;
-  background-color: #24243b;
+  background-color: #171725;
   color: #331E36;
   transition: background-color 0.3s, color 0.3s;
 }
@@ -36,13 +36,13 @@ body {
 }
 
 .nav-links a {
-  color: #b1d1ce;
+  color: #fcfdfd;
   text-decoration: none;
   font-weight: 500;
 }
 
 .nav-links a:hover {
-  color: #cad6dc;
+  color: #a2dbf7;
 }
 
 /* Dropdown */
@@ -59,7 +59,7 @@ body {
 }
 
 .dropdown-content a {
-  color: #bbd8d6;
+  color: #fdfefe;
   display: block;
 }
 
@@ -84,7 +84,7 @@ body {
   align-items: center;
   justify-content: center;
   text-align: center;
-  color: #afc9c0;
+  color: #fdfefe;
   padding: 20px;
 }
 
@@ -98,12 +98,19 @@ body {
 }
 
 .cta-btn {
+  display: flex;
   background-color: #fb3f06;
   padding: 10px 20px;
   border-radius: 5px;
   text-decoration: none;
   color: #f8f6f8;
   font-weight: bold;
+  width:150px;
+  justify-content: center;
+  flex-direction:column;
+  margin-left: 40%;
+  gap: 30px;
+  margin-bottom: 20px;
 }
 
 /* User Boxes */
@@ -155,4 +162,14 @@ footer {
 .dark-mode .box {
   background-color: #41337A;
   color: #ECFEE8;
+}
+.close-button
+{
+  background-color: #42afe5;
+}
+
+.close-btn {
+    margin-top: 10px;
+    background: #ba2727;
+    text-decoration: none;
 }

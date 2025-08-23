@@ -1,0 +1,86 @@
+
+
+body {
+  font-family: Arial, sans-serif;
+  background: url("../img4.jpg") no-repeat center center/cover;
+  display: flex;
+  flex-direction: column; /* stack content vertically */
+  min-height: 100vh;      /* full viewport height */
+  margin: 0;
+  padding: 20px;
+  justify-content: center; /* vertical centering */
+  align-items: center;     /* horizontal centering */
+}
+
+.container {
+  width: 500px;
+  background: rgba(255, 255, 255, 0.9); /* semi-transparent */
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  /* remove flex:1 to prevent stretching */
+}
+
+
+h1 {
+  font-size: 18px;
+  color: #f7f6f8;
+  text-align: center;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin: 10px 0;
+  padding: 10px;
+  border-bottom: 1px solid #0b0b0b;
+}
+
+a {
+  text-decoration: none;
+  color: #043a36;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+footer {
+  width: 100%; /* span full width of viewport */
+  background-color: #331E36;
+  color: #fbfbfb;
+  text-align: center;
+  padding: 20px;
+  margin-top: auto; /* pushes footer to bottom */
+  box-sizing: border-box; /* ensures padding doesn’t exceed width */
+  position: relative; /* keeps it in normal flow */
+}
+header {
+  width: 100%;                /* full width */
+  background-color: #331E36;  /* blue */
+  padding: 25px;
+  text-align: center;
+  border-radius: 10px;
+  color: #fff;               /* white text */
+  box-shadow: 0 4px 10px rgba(249, 248, 248, 0.2);
+  margin-bottom: 20px;       /* space below */
+}
+
+/* Style the main title */
+header h1 {
+  font-size: 28px;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* Style the subtitle */
+header p {
+  font-size: 16px;
+  margin: 5px 0 0 0;
+}
+.lat{
+  color: black;
+}
